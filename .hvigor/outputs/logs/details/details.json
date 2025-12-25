@@ -1,0 +1,86 @@
+{
+  "HVIGOR_OHOS_PLUGIN": {
+    "MODULES": [
+      {
+        "MODULE_NAME": "923fe53966c6cd9343e11af776cd4b05be315ea4b200b02e4d5dfb0f929b73bf",
+        "API_TYPE": "stageMode",
+        "INCREMENTAL_TASKS": {
+          "COMPILE_ARKTS": true
+        }
+      }
+    ],
+    "NATIVE_COMPILER": "Default",
+    "BUILD_MODE": "release"
+  },
+  "HVIGOR": {
+    "IS_INCREMENTAL": true,
+    "IS_DAEMON": true,
+    "IS_PARALLEL": true,
+    "IS_HVIGORFILE_TYPE_CHECK": false,
+    "TASK_TIME": {
+      "923fe53966c6cd9343e11af776cd4b05be315ea4b200b02e4d5dfb0f929b73bf": {
+        "init": 399500,
+        "PreBuild": 179795900,
+        "CreateModuleInfo": 632600,
+        "ConfigureCmake": 305800,
+        "MergeProfile": 6783100,
+        "CreateBuildProfile": 7362600,
+        "PreCheckSyscap": 298400,
+        "GeneratePkgContextInfo": 11021800,
+        "ProcessIntegratedHsp": 801800,
+        "BuildNativeWithCmake": 318500,
+        "MakePackInfo": 19379100,
+        "SyscapTransform": 8158000,
+        "ProcessProfile": 219462400,
+        "ProcessStartupConfig": 1336300,
+        "BuildNativeWithNinja": 1052000,
+        "ProcessLibs": 12395600,
+        "CompileResource": 314677200,
+        "BuildJS": 12559000,
+        "CompileArkTS": 2389851900,
+        "GeneratePkgModuleJson": 7199000,
+        "ProcessCompiledResources": 789200,
+        "PackageHap": 92631900,
+        "PackingCheck": 7011000,
+        "SignHap": 221401700,
+        "CollectDebugSymbol": 12647200,
+        "assembleHap": 195400
+      },
+      "APP": {
+        "init": 226500,
+        "PreBuildApp": 396800,
+        "DuplicateDependencyCheck": 283100,
+        "MakeProjectPackInfo": 12678400,
+        "ProcessProjectPrivacyProfile": 21827700,
+        "GeneratePackRes": 1801300,
+        "PackageApp": 693433900,
+        "SignApp": 142639000,
+        "assembleApp": 157400
+      }
+    },
+    "APIS": [
+      "getHvigorConfig",
+      "getRootNodeDescriptor",
+      "getChildNode",
+      "getNodeByName",
+      "getAllNodes",
+      "getRootNode",
+      "getNodeName",
+      "getNodePath",
+      "subNodes",
+      "getExtraOption",
+      "getExtParam",
+      "getExtParams",
+      "getProperty",
+      "getProperties",
+      "getProductName",
+      "nodesEvaluated",
+      "getParameter",
+      "getCommandEntryTask",
+      "getStartParams"
+    ],
+    "CONFIG_PROPERTIES": {},
+    "TOTAL_TIME": 4696444300,
+    "BUILD_ID": "202512252018500210"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "release",
+        "type": "HarmonyOS",
+        "material": {
+          "storeFile": "C:/Users/13825/Desktop/yuanqi_jiezou/entry/release.p12",
+          "storePassword": "0000001831A726FE007729C674F3AAB4CCC4D94A9751206F069320AA46CC85D3A185B3B42F2E4BCC",
+          "keyAlias": "zjp",
+          "keyPassword": "00000018FE7B6FB81B4E820CB2FB2F9533FCC1AFF6B914D655B3D103310A10BC490B43B3BFFFDA37",
+          "signAlg": "SHA256withECDSA",
+          "profile": "C:/Users/13825/Desktop/yuanqi_jiezou/entry/yuanqi_profile_newRelease.p7b",
+          "certpath": "C:/Users/13825/Desktop/yuanqi_jiezou/entry/yuanqi_new.cer"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "release",
+        // 关键：指向 release 配置
+        "compileSdkVersion": "6.0.1(21)",
+        "compatibleSdkVersion": "6.0.1(21)",
+        "targetSdkVersion": "6.0.1(21)",
+        "runtimeOS": "HarmonyOS"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}

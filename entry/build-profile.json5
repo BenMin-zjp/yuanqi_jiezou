@@ -1,0 +1,11 @@
+{
+  "apiType": "stageMode",
+  "buildOption": {
+  },
+  "targets": [  // <--- 重点检查这里！
+    {
+      "name": "default",  // 这个名字必须和根目录下的一致
+      "runtimeOS": "HarmonyOS"
+    }
+  ]
+}

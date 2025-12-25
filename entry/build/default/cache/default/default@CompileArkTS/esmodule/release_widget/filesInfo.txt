@@ -1,0 +1,1 @@
+C:/Users/13825/Desktop/yuanqi_jiezou/entry/build/default/cache/default/default@CompileArkTS/esmodule/release_widget/entry/src/main/ets/widget/WidgetCard.ts;com.zjp.yuanqi_jiezou/entry/ets/widget/WidgetCard;esm;entry|entry|1.0.0|src/main/ets/widget/WidgetCard.ts;entry;false;ets
